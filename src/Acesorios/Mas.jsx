@@ -9,13 +9,13 @@ function Mas () {
             imagen: "/img/tacones cafes.jpg",
         },
         {
-            nombre:"Bolso de cuero ",
+            nombre:"Bolso de cuero",
             precio:"$320",
             imagen:"/img/bolso de cuero.jpg", 
 
         },
         {
-            nombre:"Traje de baño ",
+            nombre:"Traje de baño",
             precio:"$200",
             imagen:"/img/traje de baño.jpg",
         },
