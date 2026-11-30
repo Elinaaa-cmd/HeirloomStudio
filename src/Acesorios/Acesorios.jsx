@@ -1,7 +1,6 @@
 
-import "./App.css";
 
-function App() {
+function Acesorios() {
   const productos = [
     {
       nombre: "Aretes dorados",
@@ -82,4 +81,4 @@ function App() {
   );
 }
 
-export default App;
+export default Acesorios;
