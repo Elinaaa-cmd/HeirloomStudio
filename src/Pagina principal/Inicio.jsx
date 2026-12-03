@@ -1,15 +1,21 @@
 
-import React from "react";
+import { useNavigate } from "react-router-dom";
 import "./styles.css";
 
 function App() {
+  const navigate = useNavigate();
+
   const handleSubmit = (event) => {
     event.preventDefault();
 
     const name = event.target.name.value;
-    const message = document.getElementById("form-message");
 
+    // Mostrar mensaje de bienvenida
+    const message = document.getElementById("form-message");
     message.textContent = `¡Bienvenido a Heirloom Studio, ${name}!`;
+
+    // Redireccionar al perfil
+    navigate("/Principal");
   };
 
   return (

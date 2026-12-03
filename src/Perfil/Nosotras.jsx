@@ -1,5 +1,3 @@
-import React from "react";
-import Layout from "../componentes/Layout";
 import "./Nosotras.css";
 
 function Nosotras() {
@@ -28,7 +26,7 @@ function Nosotras() {
                 rel="noreferrer"
                 aria-label="Visitar Cupcady"
               >
-                <img src="/user.png" alt="Usuario" />
+                <img src="/img/Buscador.png" alt="Usuario" />
               </a>
             </li>
 
@@ -40,7 +38,7 @@ function Nosotras() {
                 rel="noreferrer"
                 aria-label="Visitar Cupcady"
               >
-                <img src="/clothes.png" alt="Ropa" />
+                <img src="/img/blusa cafe con capa.jpg" alt="Ropa" />
               </a>
             </li>
 
@@ -52,7 +50,7 @@ function Nosotras() {
                 rel="noreferrer"
                 aria-label="Visitar Cupcady"
               >
-                <img src="/home.png" alt="Inicio" />
+                <img src="/img/inicio.png" alt="Inicio" />
               </a>
             </li>
           </ul>
@@ -76,7 +74,7 @@ function Nosotras() {
           </p>
 
           <img
-            src="/517351075923315155.jpg"
+            src="/img/blanco.jpg"
             alt="Ropa de segunda mano"
           />
         </div>
@@ -89,7 +87,7 @@ function Nosotras() {
           </p>
 
           <img
-            src="/fashion magazine.jpg"
+            src="/img/falda.jpg"
             alt="Revista de moda"
           />
         </div>

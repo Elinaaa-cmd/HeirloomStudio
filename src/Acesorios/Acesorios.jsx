@@ -5,32 +5,32 @@ function Acesorios() {
     {
       nombre: "Aretes dorados",
       precio: "$340",
-      imagen: "/images/aretes-dorados.png",
+      imagen: "/img/tacones cafes.jpg",
     },
     {
       nombre: "Aretes piedra",
       precio: "$200",
-      imagen: "/images/aretes-piedra.png",
+      imagen: "/img/bolso de cuero.jpg",
     },
     {
       nombre: "Mascada café con puntos",
       precio: "$155",
-      imagen: "/images/mascada.png",
+      imagen: "/img/gorra de tela.jpg",
     },
     {
       nombre: "Aretes colgantes flor",
       precio: "$395",
-      imagen: "/images/aretes-flor.png",
+      imagen: "/img/calcetas.jpg",
     },
     {
       nombre: "Set 3 pulseras rígidas",
       precio: "$210",
-      imagen: "/images/pulseras.png",
+      imagen: "/img/traje de baño negro.jpg",
     },
     {
       nombre: "Lentes de sol cafés",
       precio: "$95",
-      imagen: "/images/lentes.png",
+      imagen: "/img/blanco.jpg",
     },
   ];
 

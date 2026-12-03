@@ -1,0 +1,266 @@
+pagina-mas {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: #f7bf69;
+  color: #1d1b18;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+pagina-mas * {
+  box-sizing: border-box;
+}
+
+encabezado-mas {
+  min-height: 145px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 34px 12px;
+}
+
+busqueda-mas {
+  width: 92px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  padding-left: 9px;
+  border: 1.5px solid #35322f;
+  border-radius: 999px;
+  background: #fff;
+}
+
+busqueda-mas input {
+  width: 100%;
+  min-width: 0;
+  height: 22px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+
+lupa-mas {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  flex: 0 0 10px;
+  margin-right: 4px;
+  border: 1.5px solid #232323;
+  border-radius: 50%;
+}
+
+lupa-mas::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 1.5px;
+  right: -4px;
+  bottom: -2px;
+  background: #232323;
+  transform: rotate(45deg);
+}
+
+titulo-mas {
+  text-align: center;
+  line-height: 1;
+}
+
+titulo-mas span {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 10px;
+}
+
+titulo-mas h1 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+acciones-mas {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+}
+
+accion-mas {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+perfil-mas {
+  border: 2px solid #24211e;
+  border-radius: 50%;
+}
+
+perfil-mas::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 7px;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid #24211e;
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+perfil-mas::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  width: 20px;
+  height: 10px;
+  border: 1.5px solid #24211e;
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  transform: translateX(-50%);
+}
+
+bolsa-mas {
+  width: 35px;
+  height: 38px;
+  border: 2px solid #24211e;
+  border-radius: 3px;
+  margin-top: 5px;
+}
+
+bolsa-mas::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: -9px;
+  width: 16px;
+  height: 12px;
+  border: 2px solid #24211e;
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+}
+
+
+bolsa-mas::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 9px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #24211e;
+  box-shadow: 13px 0 #24211e;
+}
+
+
+inicio-mas::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 12px;
+  width: 22px;
+  height: 20px;
+  border: 2px solid #24211e;
+  border-top: 0;
+}
+
+inicio-mas::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  width: 26px;
+  height: 26px;
+  border-left: 2px solid #24211e;
+  border-top: 2px solid #24211e;
+  transform: rotate(45deg);
+}
+
+productos-mas {
+  max-width: 760px;
+  margin: 10px auto 0;
+  padding: 0 18px 35px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 38px 46px;
+}
+
+producto-mas {
+  min-width: 0;
+  text-align: center;
+}
+
+propietario-mas {
+  height: 16px;
+  margin: 0 0 2px;
+  font-family: Arial, sans-serif;
+  font-size: 7px;
+  text-align: left;
+}
+
+producto-mas img {
+  width: 100%;
+  height: 155px;
+  display: block;
+  object-fit: contain;
+  background: #fff;
+}
+
+producto-mas h2 {
+  min-height: 26px;
+  margin: 7px 0 1px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: capitalize;
+}
+
+precio-mas {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  encabezado-mas {
+    grid-template-columns: 1fr auto;
+  }
+
+  titulo-mas {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  busqueda-mas {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  acciones-mas {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  productos-mas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 430px) {
+  productos-mas {
+    max-width: 280px;
+    grid-template-columns: 1fr;
+  }
+
+  producto-mas img {
+    height: 220px;
+  }
+}

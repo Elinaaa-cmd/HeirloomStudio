@@ -17,7 +17,7 @@ function Mas () {
         {
             nombre:"Traje de baño",
             precio:"$200",
-            imagen:"/img/traje de baño.jpg",
+            imagen:"/img/traje de baño.png",
         },
         {
             nombre:"Traje de baño de color negro",

@@ -1,6 +1,6 @@
-import "./App.css";
+import "../App.css";
 
-function inferior(){
+function Inferior(){
     const productos =[
         {
             nombre: "Mini short de mezclilla",
@@ -21,7 +21,7 @@ function inferior(){
         {
             nombre:"Jeans de mezclilla",
             precio:"$155",
-            imagen:"/img/mezcilla.jpg",
+            imagen:"/img/mezclilla.jpg",
         },
         {
             nombre:"falda de mezclilla",    
@@ -44,7 +44,7 @@ function inferior(){
 
             <h1>Sección de Inferior</h1>
 
-            <diV className="contenedor-productos">  
+            <div className="contenedor-productos">  
                 {productos.map((producto,index) => (
                     <div className="tarjeta-producto" key={index}>
                         <img src={producto.imagen} alt={producto.nombre} />
@@ -53,7 +53,7 @@ function inferior(){
                     </div>
                 ))}
 
-            </diV>
+            </div>
         </div>
 
 
@@ -62,4 +62,4 @@ function inferior(){
     )
 
 }
-export default inferior;
+export default Inferior;

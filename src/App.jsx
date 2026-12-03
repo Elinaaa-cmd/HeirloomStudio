@@ -2,12 +2,13 @@
 import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Acesorios from './Acesorios/Acesorios';
-import inferior from './Acesorios/inferior';
+import Inferior from './Acesorios/inferior';
 import Mas from './Acesorios/Mas';
-import superior from './Acesorios/superior';
+import Superior from './Acesorios/superior';
 import Nosotras from './Perfil/Nosotras';
 import Inicio from './Pagina principal/Inicio';
-import Perfil from './Perfil/perfil'; 
+import Perfil from './Perfil/Perfil';
+import Principal from './Pagina principal/Principal';
 
 
 
@@ -15,15 +16,16 @@ import Perfil from './Perfil/perfil';
 function App() {
   return (
     <BrowserRouter>
-      <Header />
       <Routes>
+        <Route path="/" element={<Inicio />} />
         <Route path="/Acesorios" element={<Acesorios />} />
-        <Route path="/inferior" element={<inferior />} />
+        <Route path="/inferior" element={<Inferior />} />
         <Route path="/Mas" element={<Mas />} />
-        <Route path="/superior" element={<superior />} />
+        <Route path="/superior" element={<Superior />} />
         <Route path="/Nosotras" element={<Nosotras />} />
         <Route path="/Perfil" element={<Perfil />} />
         <Route path="/Inicio" element={<Inicio />} />
+        <Route path="/Principal" element={<Principal />} />
       </Routes>
     </BrowserRouter>
   );

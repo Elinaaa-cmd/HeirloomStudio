@@ -1,0 +1,144 @@
+
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 28px 16px;
+}
+
+page {
+  width: min(100%, 980px);
+}
+
+page-label {
+  margin: 0 0 8px;
+  color: #b7b7b7;
+  font: 12px Arial, sans-serif;
+  text-align: left;
+}
+
+welcome-art {
+  min-height: 310px;
+  aspect-ratio: 1.58;
+  display: grid;
+  place-items: center;
+  padding: 30px;
+  background: repeating-conic-gradient(
+    from -18deg at 50% 50%,
+    #168d91 0deg 18deg,
+    #fae9a8 18deg 36deg,
+    #d95546 36deg 54deg,
+    #f4bf58 54deg 72deg
+  );
+}
+
+login-card {
+  width: min(74%, 650px);
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: #fff;
+  text-align: center;
+}
+
+login-card h1 {
+  margin: 0;
+  font-size: clamp(24px, 5vw, 36px);
+  font-weight: 400;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+}
+
+subtitle {
+  margin: 8px 0 10px;
+  font-size: 11px;
+  font-style: italic;
+}
+
+login-card form {
+  width: min(100%, 340px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+login-card input {
+  width: 100%;
+  height: 31px;
+  margin-bottom: 14px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 6px;
+  outline-color: #207d89;
+  background: #f0f0f0;
+  color: #272727;
+  font: 11px Georgia, "Times New Roman", serif;
+}
+
+login-card input::placeholder {
+  color: #444;
+  opacity: 1;
+}
+
+login-card button {
+  min-width: 110px;
+  min-height: 29px;
+  margin-top: 8px;
+  padding: 5px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #237b89;
+  color: #fff;
+  cursor: pointer;
+  font: 11px Georgia, "Times New Roman", serif;
+}
+
+login-card button:hover {
+  background: #195e69;
+}
+
+login-card button:focus-visible {
+  outline: 2px solid #171615;
+  outline-offset: 3px;
+}
+
+form-message {
+  margin: 7px 0 0;
+  color: #666;
+  font-size: 8px;
+  font-style: italic;
+}
+
+visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 600px) {
+  welcome-art {
+    min-height: 420px;
+    aspect-ratio: auto;
+    padding: 20px;
+  }
+
+  login-card {
+    width: 100%;
+    min-height: 300px;
+    padding: 28px 22px;
+  }
+
+  login-card h1 {
+    white-space: normal;
+  }
+}

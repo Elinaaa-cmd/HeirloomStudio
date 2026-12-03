@@ -1,12 +1,11 @@
 import { useState, useRef, useEffect } from "react";
 import "./Perfil.css";
 
-// Ajusta estas rutas a donde tengas tus íconos
-import Buscar from "./assets/buscar.png";
-import Carrito from "./assets/carrito.png";
-import inicio from "./assets/inicio.png";
-import Usuario from "./assets/usuario.png";
-import IconoFoto from "./assets/agregar-foto.png";
+const Buscar = "/img/Buscador.png";
+const Carrito = "/img/carrito.png";
+const inicio = "/img/inicio.png";
+const Usuario = "/img/Buscador.png";
+const IconoFoto = "/img/inicio.png";
 
 function Perfil({ onGuardar }) {
   const [titulo, setTitulo] = useState("");
