@@ -6,9 +6,11 @@ import Inferior from './Acesorios/inferior';
 import Mas from './Acesorios/Mas';
 import Superior from './Acesorios/superior';
 import Nosotras from './Perfil/Nosotras';
-import Inicio from './Pagina principal/Inicio';
+import Inicio from './Paginaprincipal/Inicio';
 import Perfil from './Perfil/Perfil';
-import Principal from './Pagina principal/Principal';
+import Principal from './Paginaprincipal/Principal';
+import Administrador from "./Administrador/InicioAdmin"; //Prueba
+
 
 
 
@@ -26,6 +28,7 @@ function App() {
         <Route path="/Perfil" element={<Perfil />} />
         <Route path="/Inicio" element={<Inicio />} />
         <Route path="/Principal" element={<Principal />} />
+        <Route path="/administrador" element={<Administrador />} /> //Prueba 
       </Routes>
     </BrowserRouter>
   );

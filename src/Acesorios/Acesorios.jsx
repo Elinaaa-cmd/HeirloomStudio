@@ -1,36 +1,38 @@
 
 
+import "./Acesorios.css";
+
 function Acesorios() {
   const productos = [
     {
       nombre: "Aretes dorados",
       precio: "$340",
-      imagen: "/img/tacones cafes.jpg",
+      imagen: "/img/pulseras.jpg",
     },
     {
       nombre: "Aretes piedra",
       precio: "$200",
-      imagen: "/img/bolso de cuero.jpg",
+      imagen: "/img/blanco.jpg",
     },
     {
       nombre: "Mascada café con puntos",
       precio: "$155",
-      imagen: "/img/gorra de tela.jpg",
+      imagen: "/img/campanado.jpg",
     },
     {
       nombre: "Aretes colgantes flor",
       precio: "$395",
-      imagen: "/img/calcetas.jpg",
+      imagen: "/img/falda.jpg",
     },
     {
       nombre: "Set 3 pulseras rígidas",
       precio: "$210",
-      imagen: "/img/traje de baño negro.jpg",
+      imagen: "/img/mezclilla.jpg",
     },
     {
       nombre: "Lentes de sol cafés",
       precio: "$95",
-      imagen: "/img/blanco.jpg",
+      imagen: "/img/short.jpg",
     },
   ];
 

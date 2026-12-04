@@ -1,7 +1,6 @@
 
-import React from "react";
-import { useNavigate } from "react-router-dom";
-import "./Inicio.css";
+import { Link } from "react-router-dom";
+import "./Principal.css";
 
 function Inicio() {
   return (
@@ -33,7 +32,7 @@ function Inicio() {
           Dale un segundo vistazo a tu ropa favorita.
         </p>
 
-        <Link to="/nosotras" className="boton-nosotros">
+        <Link to="/Nosotras" className="boton-nosotros">
           Nosotras
         </Link>
 
@@ -41,7 +40,7 @@ function Inicio() {
 
           <div className="categoria">
             <img
-              src="/img/blusa cafe con capa.jpg"
+              src="/img/blusa-cafe-con-capa.jpg"
               alt="Ropa superior"
             />
 
@@ -52,7 +51,7 @@ function Inicio() {
 
           <div className="categoria">
             <img
-              src="/img/mezclilla.jpg"
+              src="img/mezclilla.jpg"
               alt="Ropa inferior"
             />
 
@@ -67,7 +66,7 @@ function Inicio() {
               alt="Accesorios"
             />
 
-            <Link to="/accesorios" className="boton-categoria">
+            <Link to="/Acesorios" className="boton-categoria">
               Accesorios
             </Link>
           </div>
@@ -78,7 +77,7 @@ function Inicio() {
               alt="Más productos"
             />
 
-            <Link to="/mas" className="boton-categoria">
+            <Link to="/Mas" className="boton-categoria">
               Más
             </Link>
           </div>

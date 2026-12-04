@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
+
+.admin-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  font-family: "Instrument Serif", "Times New Roman", serif;
+
+  /* Si pones tu imagen en public/fondo.jpg se usa; si no, se ve este fondo de rayos */
+  background:
+    url("/fondo.jpg") center / cover no-repeat,
+    repeating-conic-gradient(
+      from 0deg at 50% 50%,
+      #e0503a 0deg 15deg,
+      #f9e4a6 15deg 30deg,
+      #2f9ca0 30deg 45deg,
+      #f2b84b 45deg 60deg,
+      #1e6f8c 60deg 75deg,
+      #f9e4a6 75deg 90deg
+    );
+}
+
+.admin-login *,
+.admin-login *::before,
+.admin-login *::after {
+  box-sizing: border-box;
+}
+
+.admin-login-tarjeta {
+  width: 100%;
+  max-width: 640px;
+  padding: 48px 32px 40px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-login-titulo {
+  margin: 0;
+  font-weight: 400;
+  font-size: 3.4rem;
+  text-align: center;
+  letter-spacing: 0.01em;
+  color: #111;
+}
+
+.admin-login-subtitulo {
+  margin: 16px 0 24px;
+  font-size: 1.1rem;
+  color: #111;
+}
+
+.admin-login-input {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 18px;
+  padding: 16px 24px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: #efefef;
+  font-family: inherit;
+  font-size: 1.1rem;
+  color: #111;
+}
+
+.admin-login-input::placeholder {
+  color: #222;
+}
+
+.admin-login-input:focus {
+  outline: none;
+  border-color: #1f7a8c;
+  background: #fff;
+}
+
+.admin-login-boton {
+  margin-top: 8px;
+  padding: 10px 36px;
+  border: none;
+  border-radius: 999px;
+  background: #1f7a8c;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.admin-login-boton:hover {
+  background: #176474;
+  transform: translateY(-1px);
+}
+
+.admin-login-enlace {
+  margin-top: 10px;
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-style: italic;
+  font-size: 0.85rem;
+  color: #111;
+  cursor: pointer;
+}
+
+.admin-login-enlace:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .admin-login-titulo {
+    font-size: 2.2rem;
+  }
+
+  .admin-login-tarjeta {
+    padding: 32px 16px 28px;
+  }
+}

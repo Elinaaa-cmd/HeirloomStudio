@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,400;0,600;1,400&family=Playfair+Display&display=swap");
 
-.descripcion {
+descripcion {
   min-height: 100vh;
   background: #339c9b;
   padding: 24px 32px 48px;
@@ -9,27 +9,27 @@
   box-sizing: border-box;
 }
 
-.descripcion *,
-.descripcion *::before,
-.descripcion *::after {
+descripcion *,
+descripcion *::before,
+descripcion *::after {
   box-sizing: border-box;
 }
 
-/* ---------- Encabezado ---------- */
-.descripcion-header {
+/* Encabezado */
+descripcion-header {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 16px;
 }
 
-.descripcion-buscador-caja {
+descripcion-buscador-caja {
   position: relative;
   width: 160px;
   height: 28px;
 }
 
-.descripcion-buscador-caja button {
+descripcion-buscador-caja button {
   position: absolute;
   left: 8px;
   top: 50%;
@@ -42,13 +42,13 @@
   cursor: pointer;
 }
 
-.descripcion-buscador-caja button img {
+descripcion-buscador-caja button img {
   width: 100%;
   height: 100%;
   display: block;
 }
 
-.descripcion-buscador {
+descripcion-buscador {
   width: 100%;
   height: 100%;
   padding: 0 12px 0 28px;
@@ -58,19 +58,19 @@
   font-family: inherit;
 }
 
-.descripcion-marca {
+descripcion-marca {
   font-family: "Playfair Display", serif;
   font-size: 1rem;
   text-align: center;
 }
 
-.descripcion-iconos {
+descripcion-iconos {
   display: flex;
   justify-content: flex-end;
   gap: 14px;
 }
 
-.descripcion-iconos button {
+descripcion-iconos button {
   width: 44px;
   height: 44px;
   padding: 0;
@@ -80,18 +80,18 @@
   transition: transform 0.15s;
 }
 
-.descripcion-iconos button:hover {
+descripcion-iconos button:hover {
   transform: scale(1.1);
 }
 
-.descripcion-iconos img {
+descripcion-iconos img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
 
-.descripcion-titulo {
+descripcion-titulo {
   margin: 24px 0 32px;
   text-align: center;
   font-family: "Playfair Display", serif;
@@ -99,13 +99,13 @@
   font-size: 2.4rem;
 }
 
-.descripcion-vacio {
+descripcion-vacio {
   text-align: center;
   font-size: 1.2rem;
 }
 
-/* ---------- Contenido ---------- */
-.descripcion-contenido {
+/*Contenido*/
+descripcion-contenido {
   display: grid;
   grid-template-columns: minmax(240px, 320px) minmax(260px, 380px);
   gap: 32px;
@@ -114,27 +114,27 @@
 }
 
 /* Fotos */
-.descripcion-foto-grande {
+descripcion-foto-grande {
   width: 100%;
   aspect-ratio: 9 / 10;
   background: #faf6f1;
   overflow: hidden;
 }
 
-.descripcion-foto-grande img {
+descripcion-foto-grande img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   display: block;
 }
 
-.descripcion-miniaturas {
+descripcion-miniaturas {
   display: flex;
   gap: 10px;
   margin-top: 16px;
 }
 
-.descripcion-miniaturas button {
+descripcion-miniaturas button {
   width: 80px;
   aspect-ratio: 9 / 10;
   padding: 0;
@@ -144,11 +144,11 @@
   overflow: hidden;
 }
 
-.descripcion-miniaturas button.activa {
+descripcion-miniaturas button.activa {
   border-color: #1f2a3a;
 }
 
-.descripcion-miniaturas img {
+descripcion-miniaturas img {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -156,24 +156,24 @@
 }
 
 /* Datos */
-.descripcion-nombre {
+descripcion-nombre {
   margin: 0 0 16px;
   font-size: 1.9rem;
   font-weight: 400;
 }
 
-.descripcion-precio {
+descripcion-precio {
   margin: 0 0 20px;
   font-size: 1.7rem;
 }
 
-.descripcion-detalle {
+descripcion-detalle {
   margin: 0 0 32px;
   font-size: 1.4rem;
   line-height: 1.15;
 }
 
-.descripcion-boton {
+descripcion-boton {
   display: block;
   margin: 0 auto;
   width: 100%;
@@ -189,31 +189,31 @@
   transition: transform 0.15s, box-shadow 0.15s;
 }
 
-.descripcion-boton:hover {
+descripcion-boton:hover {
   transform: translateY(-1px);
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
 }
 
-/* ---------- Responsive ---------- */
+/* Responsive */
 @media (max-width: 700px) {
-  .descripcion {
+  descripcion {
     padding: 16px;
   }
 
-  .descripcion-header {
+  descripcion-header {
     grid-template-columns: 1fr;
     justify-items: center;
   }
 
-  .descripcion-iconos {
+  descripcion-iconos {
     justify-content: center;
   }
 
-  .descripcion-titulo {
+  descripcion-titulo {
     font-size: 1.8rem;
   }
 
-  .descripcion-contenido {
+  descripcion-contenido {
     grid-template-columns: 1fr;
     max-width: 380px;
     margin-inline: auto;

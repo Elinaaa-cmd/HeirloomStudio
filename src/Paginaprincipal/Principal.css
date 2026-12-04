@@ -5,7 +5,7 @@
   box-sizing: border-box;
 }
 
-pagina-inicio {
+.pagina-inicio {
   min-height: 100vh;
   width: 100%;
   background-color: #fff0b3;
@@ -14,7 +14,7 @@ pagina-inicio {
 }
 
 /* Encabezado */
-encabezado {
+.encabezado {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -29,6 +29,7 @@ encabezado {
 }
 
 .logo h1 {
+  margin: 0;
   font-size: 30px;
   font-weight: normal;
   font-style: italic;
