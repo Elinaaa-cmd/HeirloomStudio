@@ -1,35 +1,36 @@
+import "./superior.css";
 
 function Superior() {
   const productos = [
     {
       nombre: "blusa cafe con capa",
       precio: "$340",
-      imagen: "/img/blusacafeconcapa.jpg",
+      imagen: "/img/topSup.jpeg",
     },
     {
       nombre: "chaqueta cafe",
       precio: "$200",
-      imagen: "/img/chaquetacafe.jpg",
+      imagen: "/img/topSup.jpeg",
     },
     {
       nombre: "Sudadera con gorro azul ",
       precio: "$155",
-      imagen: "/img/sudaderacongorroazul..jpg",
+      imagen: "/img/topSup.jpeg",
     },
     {
       nombre: "Blusa ajustado con rayas cafe ",
       precio: "$500",
-      imagen: "/img/blusaajustadoconrayascafe.jpg",
+      imagen: "/img/topSup.jpeg",
     },
     {
       nombre: "Playera blanca con estampado",
       precio: "$190",
-      imagen: "/img/playerablancaconestampado.jpg",
+      imagen: "/img/topSup.jpeg",
     },
     {
       nombre: "Top de puntos",
       precio: "$300",
-      imagen: "/img/topdepunto.jpg",
+      imagen: "/img/topSup.jpeg",
     },
 
 

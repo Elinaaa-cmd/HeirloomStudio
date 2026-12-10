@@ -42,7 +42,7 @@ function Inicio() {
 
           <div className="categoria">
             <img
-              src="/img/blusacafeconcapa.jpg"
+              src="/img/topSup.jpeg"
               alt="Ropa superior"
             />
 
@@ -75,7 +75,7 @@ function Inicio() {
 
           <div className="categoria">
             <img
-              src="/img/bolsodecuero.jpg"
+              src="/img/zapatos.jpeg"
               alt="Más productos"
             />
 

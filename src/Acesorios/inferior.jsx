@@ -1,4 +1,5 @@
-import "../App.css";
+import "./inferior.css";
+
 
 function Inferior(){
     const productos =[

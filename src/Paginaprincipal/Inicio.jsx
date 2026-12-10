@@ -1,6 +1,6 @@
 
 import { useNavigate } from "react-router-dom";
-import "./styles.css";
+import "./inicio.css";
 
 function App() {
   const navigate = useNavigate();
@@ -20,7 +20,7 @@ function App() {
 
   return (
     <main className="page">
-      <div className="page-label">Inicio</div>
+      
 
       <section
         className="welcome-art"
