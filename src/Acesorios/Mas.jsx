@@ -6,23 +6,23 @@ function Mas () {
         {
             nombre: "Tacones de color marron",
             precio:"$155",
-            imagen: "/img/tacones cafes.jpg",
+            imagen: "/img/taconescafes.jpg",
         },
         {
             nombre:"Bolso de cuero",
             precio:"$320",
-            imagen:"/img/bolso de cuero.jpg", 
+            imagen:"/img/bolsodecuero.jpg", 
 
         },
         {
             nombre:"Traje de baño",
             precio:"$200",
-            imagen:"/img/traje de baño.png",
+            imagen:"/img/trajedebaño.png",
         },
         {
             nombre:"Traje de baño de color negro",
             precio:"$300",
-            imagen:"/img/traje de baño negro.jpg",
+            imagen:"/img/trajedebañonegro.jpg",
         },
         {
             nombre:"Calcetas de algodón",
@@ -32,7 +32,7 @@ function Mas () {
         {
             nombre:"Gorra de tela ",
             precio:"$250",
-            imagen:"/img/gorra de tela.jpg",
+            imagen:"/img/gorradetela.jpg",
         }
 
     ];

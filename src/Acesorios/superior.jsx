@@ -4,32 +4,32 @@ function Superior() {
     {
       nombre: "blusa cafe con capa",
       precio: "$340",
-      imagen: "/img/blusa cafe con capa.jpg",
+      imagen: "/img/blusacafeconcapa.jpg",
     },
     {
       nombre: "chaqueta cafe",
       precio: "$200",
-      imagen: "/img/chaqueta cafe.jpg",
+      imagen: "/img/chaquetacafe.jpg",
     },
     {
       nombre: "Sudadera con gorro azul ",
       precio: "$155",
-      imagen: "/img/sudadera con gorro azul..jpg",
+      imagen: "/img/sudaderacongorroazul..jpg",
     },
     {
       nombre: "Blusa ajustado con rayas cafe ",
       precio: "$500",
-      imagen: "/img/blusa ajustado con rayas cafe.jpg",
+      imagen: "/img/blusaajustadoconrayascafe.jpg",
     },
     {
       nombre: "Playera blanca con estampado",
       precio: "$190",
-      imagen: "/img/playera blanca con estampado.jpg",
+      imagen: "/img/playerablancaconestampado.jpg",
     },
     {
       nombre: "Top de puntos",
       precio: "$300",
-      imagen: "/img/top de punto.jpg",
+      imagen: "/img/topdepunto.jpg",
     },
 
 

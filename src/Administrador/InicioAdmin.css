@@ -8,8 +8,6 @@
   padding: 24px;
   box-sizing: border-box;
   font-family: "Instrument Serif", "Times New Roman", serif;
-
-  /* Si pones tu imagen en public/fondo.jpg se usa; si no, se ve este fondo de rayos */
   background:
     url("/fondo.jpg") center / cover no-repeat,
     repeating-conic-gradient(

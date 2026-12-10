@@ -28,7 +28,7 @@ function App() {
         <Route path="/Perfil" element={<Perfil />} />
         <Route path="/Inicio" element={<Inicio />} />
         <Route path="/Principal" element={<Principal />} />
-        <Route path="/administrador" element={<Administrador />} /> //Prueba 
+        <Route path="/administrador" element={<Administrador />} />
       </Routes>
     </BrowserRouter>
   );

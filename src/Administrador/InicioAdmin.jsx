@@ -9,12 +9,8 @@ function InicioAdmin() {
   const [correo, setCorreo] = useState("");
   const [contrasena, setContrasena] = useState("");
 
-  // Iniciar sesión como administrador
   const iniciarSesion = (evento) => {
     evento.preventDefault();
-
-    // Aquí después se verificará con la base de datos.
-    // Por ahora, si llenó todo, entra a la página del administrador.
     navegar("/administrador");
   };
 
@@ -58,7 +54,7 @@ function InicioAdmin() {
         <button
           type="button"
           className="admin-login-enlace"
-          onClick={() => navegar("/inicio")}
+          onClick={() => navegar("/Inicio")}
         >
           Iniciar sesión como usuario
         </button>

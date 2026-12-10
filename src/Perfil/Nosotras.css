@@ -1,3 +1,5 @@
+/* Distribuye la cabecera en tres columnas:
+   buscador a la izquierda, titulos al centro e iconos a la derecha. */
 .header {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
@@ -6,6 +8,8 @@
     padding-top: 15px;
 }
 
+/* La lista elimina viñetas y coloca sus iconos en una fila horizontal.
+   justify-content: flex-end los mueve hacia la derecha. */
 .LINKSSSS {
     display: flex;
     justify-content: flex-end;
@@ -18,6 +22,8 @@
     padding-right: 20px;
 }
 
+/* Campo de busqueda: barra blanca con borde azul y esquinas redondeadas.
+   El padding derecho deja espacio para el icono de buscar. */
 .buscador input {
     width: 100%;
     height: 28px;
@@ -28,6 +34,7 @@
     font-family: var(--fuente);
 }
 
+/* Contenedor relativo del buscador: permite colocar el boton sobre el campo. */
 .buscador {
     position: relative;
     width: 160px;
@@ -35,6 +42,7 @@
     transform: translateY(20px);
 }
 
+/* Boton transparente colocado verticalmente al centro sobre el lado derecho. */
 .buscador button {
     position: absolute;
     right: 8px;
@@ -47,6 +55,8 @@
     color: #2b3a55;
 }
 
+/* Estilo base compartido por los textos de nombre y encabezado.
+   Ambos aparecen centrados y en mayusculas cuando corresponda. */
 .titulo-de-studio {
     margin: 0;
     font-size: 0.8rem;
@@ -54,6 +64,8 @@
     text-align: center;
 }
 
+/* Titulo principal: ocupa todas las columnas y aparece grande y limpio.
+   Esta regla tiene prioridad sobre el selector anterior por ser mas especifica. */
 h1.titulo-de-studio {
     grid-column: 1 / -1;
     font-size: 2.4rem;
@@ -62,6 +74,7 @@ h1.titulo-de-studio {
     margin-top: 5px;
 }
 
+/* Cada bloque de informacion usa Flexbox para mantener texto e imagen juntos. */
 .img-and-text {
     display: flex;
     align-items: center;
@@ -69,6 +82,7 @@ h1.titulo-de-studio {
     margin-top: 25px;
 }
 
+/* Las imagenes ocupan el 35% del bloque y conservan proporcion sin deformarse. */
 .img-and-text img {
     width: 35%;
     height: auto;
@@ -76,6 +90,8 @@ h1.titulo-de-studio {
     object-fit: cover;
 }
 
+/* El texto ocupa aproximadamente la mitad del bloque y se muestra con tipografia grande.
+   El margen grande separa visualmente el parrafo de los bordes cercanos. */
 .img-and-text p {
     width: 50%;
     margin: 0;
@@ -84,16 +100,21 @@ h1.titulo-de-studio {
     margin: 70px;
 }
 
+/* Invierte el orden horizontal: la imagen queda a la izquierda y el texto a la derecha. */
 .img-and-text.invertido {
     flex-direction: row-reverse;
 }
 
+/* Convierte los iconos del encabezado en cuadrados de 46 por 46 pixeles.
+   display: block evita espacios extra debajo de las imagenes. */
 .IMG img {
     width: 46px;
     height: 46px;
     display: block;
 }
 
+/* Contenedor general: centra la pagina y limita su ancho a 700 pixeles.
+   El padding crea separacion interior alrededor de todo el contenido. */
 .pagina {
     max-width: 700px;
     margin: 0 auto;
@@ -101,6 +122,8 @@ h1.titulo-de-studio {
 }
 
 
+/* El enlace de contacto aparece como una pastilla blanca centrada debajo del contenido.
+   width: fit-content ajusta su ancho al texto y al padding. */
 .contacto {
     display: block;
     width: fit-content;
