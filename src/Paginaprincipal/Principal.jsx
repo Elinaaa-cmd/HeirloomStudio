@@ -19,7 +19,9 @@ function Inicio() {
 
         <div className="iconos">
           <span>♧</span>
-          <span>♙</span>
+          <Link to="/Perfil" aria-label="Ir a Perfil">
+            <span>♙</span>
+          </Link>
           <span>⌂</span>
         </div>
 
@@ -29,7 +31,7 @@ function Inicio() {
       <main className="contenido">
 
         <p className="frase">
-          Dale un segundo vistazo a tu ropa favorita.
+          Dale un una segunda oportunidad a la ropa, no a tu ex.
         </p>
 
         <Link to="/Nosotras" className="boton-nosotros">

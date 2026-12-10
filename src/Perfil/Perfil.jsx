@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import { Link } from "react-router-dom";
 import "./Perfil.css";
 
 const Buscar = "/img/Buscador.png";
@@ -123,20 +124,20 @@ function Perfil({ onGuardar }) {
         </form>
 
         <div className="perfil-titulos">
-          <span className="perfil-marca">HEIRLOOM STUDIO</span>
+          <Link to="/Principal" className="perfil-marca-link" aria-label="Volver a Principal">
+            <span className="perfil-marca">HEIRLOOM STUDIO</span>
+          </Link>
           <h1 className="perfil-titulo">PERFIL</h1>
         </div>
 
         <nav className="perfil-iconos">
-          <button type="button" aria-label="Perfil">
-            <img src={Usuario} alt="" />
-          </button>
-          <button type="button" aria-label="Carrito">
-            <img src={Carrito} alt="" />
-          </button>
-          <button type="button" aria-label="Inicio">
-            <img src={inicio} alt="" />
-          </button>
+          <span aria-label="Carrito">♧</span>
+          <Link to="/Perfil" aria-label="Ir a Perfil">
+            <span>♙</span>
+          </Link>
+          <Link to="/Principal" aria-label="Volver a Principal">
+            <span>⌂</span>
+          </Link>
         </nav>
       </header>
 

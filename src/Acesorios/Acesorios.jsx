@@ -15,7 +15,7 @@ function Acesorios() {
       imagen: "/img/blanco.jpg",
     },
     {
-      nombre: "Mascada café con puntos",
+      nombre: "Mascada café conpuntos",
       precio: "$155",
       imagen: "/img/campanado.jpg",
     },
